@@ -1,6 +1,6 @@
 Package: ggsegverse
 Title: Easily Install and Load the 'ggsegverse' Brain Visualisation Ecosystem
-Version: 0.0.1.9002
+Version: 0.0.1.9003
 Authors@R: c(
     person("Athanasia Mo", "Mowinckel",
             email = "a.m.mowinckel@psykologi.uio.no",
@@ -20,10 +20,10 @@ Encoding: UTF-8
 Depends:
     R (>= 4.2.0)
 Imports:
-    ggseg.formats (>= 0.0.4.9032),
-    ggseg (>= 2.2.1.9021),
-    ggseg3d (>= 2.1.2.9016),
-    ggseg.meshes (>= 0.0.1.9002),
+    ggseg.formats (>= 0.0.4.9041),
+    ggseg (>= 2.2.1.9025),
+    ggseg3d (>= 2.1.2.9017),
+    ggseg.meshes (>= 0.0.1.9003),
     ggplot2,
     cli,
     dplyr,
