@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">ggsegverse</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.1.9002</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.1.9003</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -35,7 +35,8 @@
 
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="development version" id="ggsegverse-development-version">ggsegverse (development version)<a class="anchor" aria-label="anchor" href="#ggsegverse-development-version"></a></h2>
-<ul><li><p><code><a href="../reference/ggseg_atlas_repos.html">ggseg_atlas_repos()</a></code> works out which packages are atlases from what they declare, not from their name: anything in the universe that builds on <code>ggseg.formats</code> and is not one of our own tools. The payload was already in hand, so this costs no extra request, and it falls back to the name shape if the API stops serving <code>_dependencies</code>.</p></li>
+<ul><li><p>The four ggsegverse floors name current main: <code>ggseg.formats</code> 0.0.4.9041, <code>ggseg</code> 2.2.1.9025, <code>ggseg3d</code> 2.1.2.9017, <code>ggseg.meshes</code> 0.0.1.9003. Each was a dev bump behind, so the floors did not require the versions carrying the fixes they depend on.</p></li>
+<li><p><code><a href="../reference/ggseg_atlas_repos.html">ggseg_atlas_repos()</a></code> works out which packages are atlases from what they declare, not from their name: anything in the universe that builds on <code>ggseg.formats</code> and is not one of our own tools. The payload was already in hand, so this costs no extra request, and it falls back to the name shape if the API stops serving <code>_dependencies</code>.</p></li>
 <li><p><code><a href="../reference/installed_ggseg_atlases.html">installed_ggseg_atlases()</a></code> warns when the r-universe lookup fails instead of reporting <code>available = NA</code> for every row, which the documentation says means the atlas is not hosted.</p></li>
 <li><p><code>installed_atlas_packages()</code> takes the library paths, so the <code>DESCRIPTION</code> filter and the cross-library dedup are testable.</p></li>
 </ul><div class="section level3">
