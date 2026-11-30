@@ -1,5 +1,10 @@
 # ggsegverse (development version)
 
+- The four ggsegverse floors name current main: `ggseg.formats` 0.0.4.9041,
+  `ggseg` 2.2.1.9025, `ggseg3d` 2.1.2.9017, `ggseg.meshes` 0.0.1.9003. Each was
+  a dev bump behind, so the floors did not require the versions carrying the
+  fixes they depend on.
+
 - `ggseg_atlas_repos()` works out which packages are atlases from what they
   declare, not from their name: anything in the universe that builds on
   `ggseg.formats` and is not one of our own tools. The payload was already in
