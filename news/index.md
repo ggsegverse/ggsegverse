@@ -1,5 +1,12 @@
 # Changelog
 
+## ggsegverse 0.0.1.9004
+
+- Spelling is now checked. With no `inst/WORDLIST`, the goodpractice
+  spelling check returns `NA`, so the ecosystem’s front-page prose was
+  never checked. `Language` is corrected to en-GB, the list holds the 26
+  domain terms, and `tests/spelling.R` fails rather than only reporting.
+
 ## ggsegverse (development version)
 
 - The four ggsegverse floors name current main: `ggseg.formats`

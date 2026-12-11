@@ -9,10 +9,10 @@ you need to go from statistics to publication-ready brain figures in R.
 ``` r
 
 library(ggsegverse)
-#> ── ggsegverse ──────────────────────────────────────────────────── 0.0.1.9003 ──
-#> ✔ ggseg.formats 0.0.4.9041 ✔ ggseg.meshes 0.0.1.9003
-#> ✔ ggseg 2.2.1.9025 ✔ ggplot2 4.0.4
-#> ✔ ggseg3d 2.1.2.9017
+#> ── ggsegverse ──────────────────────────────────────────────────── 0.0.1.9004 ──
+#> ✔ ggseg.formats 0.0.4.9057 ✔ ggseg.meshes 0.0.1.9003
+#> ✔ ggseg 2.2.1.9037 ✔ ggplot2 4.0.5
+#> ✔ ggseg3d 2.1.2.9030
 ```
 
 ## What you get
