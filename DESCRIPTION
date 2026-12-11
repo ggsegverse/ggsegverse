@@ -39,6 +39,7 @@ Additional_repositories: https://ggsegverse.r-universe.dev
 Suggests:
     knitr,
     rmarkdown,
+    spelling,
     testthat (>= 3.0.0),
     withr
 VignetteBuilder: knitr
