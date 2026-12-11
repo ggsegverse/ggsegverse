@@ -1,6 +1,6 @@
 Package: ggsegverse
 Title: Easily Install and Load the 'ggsegverse' Brain Visualisation Ecosystem
-Version: 0.0.1.9003
+Version: 0.0.1.9004
 Authors@R: c(
     person("Athanasia Mo", "Mowinckel",
             email = "a.m.mowinckel@psykologi.uio.no",
@@ -34,11 +34,12 @@ Imports:
 URL: https://ggsegverse.github.io/ggsegverse/,
     https://github.com/ggsegverse/ggsegverse
 BugReports: https://github.com/ggsegverse/ggsegverse/issues
-Language: en-US
+Language: en-GB
 Additional_repositories: https://ggsegverse.r-universe.dev
 Suggests:
     knitr,
     rmarkdown,
+    spelling,
     testthat (>= 3.0.0),
     withr
 VignetteBuilder: knitr
