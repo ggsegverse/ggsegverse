@@ -26,7 +26,7 @@ Loading ggsegverse attaches the following packages:
 
 | Package | Description |
 |----|----|
-| [ggseg.formats](https://github.com/ggsegverse/ggseg.formats) | Atlas data structures and S3 classes |
+| [ggseg.formats](https://github.com/ggsegverse/ggseg.formats) | Atlas data structures and S7 classes |
 | [ggseg](https://github.com/ggsegverse/ggseg) | 2D brain region plotting with `geom_brain()` |
 | [ggseg3d](https://github.com/ggsegverse/ggseg3d) | Interactive 3D brain visualization |
 | [ggseg.meshes](https://github.com/ggsegverse/ggseg.meshes) | Additional cortical and cerebellar surface meshes for 3D rendering |

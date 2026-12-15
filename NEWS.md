@@ -1,3 +1,8 @@
+# ggsegverse 0.0.1.9005
+
+- The package no longer imports the deprecated `as_brain_atlas()`, and the
+  README describes ggseg.formats' classes as S7 rather than S3.
+
 # ggsegverse 0.0.1.9004
 
 - Spelling is now checked. With no `inst/WORDLIST`, the goodpractice spelling
