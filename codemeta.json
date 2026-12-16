@@ -8,7 +8,7 @@
   "codeRepository": "https://github.com/ggsegverse/ggsegverse",
   "issueTracker": "https://github.com/ggsegverse/ggsegverse/issues",
   "license": "https://spdx.org/licenses/MIT",
-  "version": "0.0.1.9004",
+  "version": "0.0.1.9005",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
@@ -241,7 +241,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "78.312KB",
+  "fileSize": "78.477KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegverse/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegverse/blob/main/README.md",
   "contIntegration": ["https://github.com/ggsegverse/ggsegverse/actions/workflows/R-CMD-check.yaml", "https://github.com/ggsegverse/ggsegverse/actions/workflows/code-quality.yaml", "https://github.com/ggsegverse/ggsegverse/actions/workflows/test-coverage.yaml"],
