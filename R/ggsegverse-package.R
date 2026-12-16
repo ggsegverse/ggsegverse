@@ -1,7 +1,7 @@
 #' @keywords internal
 #' @importFrom ggplot2 ggplot
 #' @importFrom ggseg GeomBrain
-#' @importFrom ggseg.formats as_brain_atlas
+#' @importFrom ggseg.formats as_ggseg_atlas
 #' @importFrom ggseg.meshes available_cortical_surfaces
 #' @importFrom ggseg3d add_glassbrain
 #' @details
