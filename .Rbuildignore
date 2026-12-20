@@ -9,3 +9,10 @@
 ^pkgdown$
 ^codemeta\.json$
 ^\.lintr$
+^doc$
+^Meta$
+^cran-comments\.md$
+^CRAN-SUBMISSION$
+^revdep$
+^.*\.Rcheck$
+^.*\.tar\.gz$

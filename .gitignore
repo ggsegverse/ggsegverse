@@ -4,3 +4,8 @@
 .DS_Store
 .Rproj.user
 docs
+.Ruserdata
+inst/doc
+/doc/
+/Meta/
+.claude/
