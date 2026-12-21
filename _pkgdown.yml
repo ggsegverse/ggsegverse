@@ -1,6 +1,13 @@
 url: https://ggsegverse.github.io/ggsegverse/
 template:
-  bootstrap: 5
+  package: ggseg.docs
+
+navbar:
+  components:
+    github:
+      icon: fa-github
+      href: https://github.com/ggsegverse/ggsegverse
+      aria-label: GitHub
 
 reference:
   - title: Core packages
