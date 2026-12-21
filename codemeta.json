@@ -241,7 +241,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "75.42KB",
+  "fileSize": "75.464KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegverse/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegverse/blob/main/README.md",
   "contIntegration": ["https://github.com/ggsegverse/ggsegverse/actions/workflows/R-CMD-check.yaml", "https://github.com/ggsegverse/ggsegverse/actions/workflows/code-quality.yaml", "https://github.com/ggsegverse/ggsegverse/actions/workflows/test-coverage.yaml"],
